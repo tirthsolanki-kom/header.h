@@ -39,3 +39,18 @@
 
 # debug information files
 *.dwo
+
+
+
+#ifindef SNOW-SIM-ULT
+#define SNOW-SIM-ULT
+
+
+#include <vector>
+struct vector13
+{
+int windflow;
+int temprature;
+}
+
+
